@@ -1,0 +1,15 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+# OS
+.DS_Store
+# 数据库配置（重要！如果配置包含敏感信息）
